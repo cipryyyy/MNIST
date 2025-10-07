@@ -1,2 +1,4 @@
 cmake-build-debug/
 models/
+mnist_handwritten_test.json
+mnist_handwritten_train.json
